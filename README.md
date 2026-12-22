@@ -25,11 +25,13 @@
 
 ## 🧑‍💻 Intership :
 **Project Intern** - _Azentio Software_
-- Developed and implemented string validation logic in Java to enforce case-sensitive handling across all fields in the Core Banking System.
-- Enhanced application reliability by introducing validation constraints, eliminating prior gaps that caused data inconsistency and errors. 
-- Improved security and performance by preventing invalid or improperly formatted data from being stored in the Oracle database. 
-- Collaborated on a microservices-based architecture using Spring/Spring Boot to integrate validation seamlessly into existing workflows. 
-- Strengthened overall system integrity by deploying validation features that safeguarded critical banking records.
+- Supported enterprise banking applications within the Kastle Universal Banking and Digital Lending platforms, handling assigned technical support issues and troubleshooting application-level problems.
+- Implemented Java-based string and character validation logic in Spring Boot microservices for core banking workflows, strengthening input validation and application data integrity.
+- Investigated data-handling inconsistencies and validation gaps in Oracle-backed applications, implementing corrective logic to prevent invalid data entries across application workflows.
+- Managed and resolved approximately 60 historical technical support tickets, investigating recurring issues, identifying root causes, and recommending workflow improvements.
+- Collaborated with technical teams to investigate application defects, support issue resolution, and maintain the reliability of enterprise banking functionality.
+- Contributed to technical knowledge sharing and product functionality discussions to improve support processes and application understanding.
+
 
 **Artificial Intelligence Programmer** - _Accent Techno Soft_
 - Developed AI models in Python using TensorFlow, PyTorch, and Scikit-Learn for machine learning and deep learning applications.
